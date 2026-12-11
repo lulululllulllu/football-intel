@@ -619,5 +619,57 @@
    }
   ],
   "result": "verloren"
+ },
+ {
+  "created_at": "2026-12-11T02:11:06+00:00",
+  "kind": "Wette des Tages",
+  "target": 2.0,
+  "total_odds": 1.6,
+  "win_probability": 0.5945,
+  "expected_return": 0.9512,
+  "legs": [
+   {
+    "competition": "I1",
+    "match_date": "2026-12-12",
+    "kickoff": "2026-12-12 19:45",
+    "kickoff_local": "Sa 12.12. 20:45",
+    "home": "Como",
+    "away": "Bologna",
+    "market": "1x2",
+    "selection": "H",
+    "label": "Sieg Como",
+    "price": 1.6,
+    "bookmaker": "skybet",
+    "p_market": 0.5945,
+    "p_model": 0.5227
+   }
+  ],
+  "result": "offen"
+ },
+ {
+  "created_at": "2026-12-11T02:11:06+00:00",
+  "kind": "Zielquote",
+  "target": 1.8,
+  "total_odds": 1.91,
+  "win_probability": 0.5002,
+  "expected_return": 0.9553,
+  "legs": [
+   {
+    "competition": "F1",
+    "match_date": "2026-12-12",
+    "kickoff": "2026-12-12 19:45",
+    "kickoff_local": "Sa 12.12. 20:45",
+    "home": "Angers",
+    "away": "Strasbourg",
+    "market": "1x2",
+    "selection": "A",
+    "label": "Sieg Strasbourg",
+    "price": 1.91,
+    "bookmaker": "skybet",
+    "p_market": 0.5002,
+    "p_model": 0.5208
+   }
+  ],
+  "result": "offen"
  }
 ]
